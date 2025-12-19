@@ -1,0 +1,28 @@
+[project]
+name = "metrics-logger"
+version = "0.1.0"
+description = "Frontend agnostic logger for observing machine learning runs. Simple API to hook into the training loop, and then just plug in grafana, streamlit, a jupyter notebook... visualize it how you want"
+readme = "README.md"
+authors = [
+    { name = "Cameron Reid", email = "csreid.cr@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+metrics-logger = "metrics_logger:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.10",
+]
+
+[tool.ruff]
+line-length=80
+
+[tool.ruff.format]
+indent-style="tab"
