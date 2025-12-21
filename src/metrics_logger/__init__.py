@@ -1,2 +1,3 @@
-def main() -> None:
-	print("Hello from metrics-logger!")
+from logger import ExperimentLogger
+
+__all__ = ['ExperimentLogger']

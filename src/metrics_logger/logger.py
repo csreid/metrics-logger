@@ -3,7 +3,7 @@ import numpy as np
 from pathlib import Path
 import json
 import time
-from typing import Optional, Union, Dict, Any
+from typing import Dict
 import matplotlib.figure
 
 from sql import queries
